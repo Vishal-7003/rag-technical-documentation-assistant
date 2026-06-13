@@ -182,8 +182,8 @@ rag-assistant/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rag-doc-assistant
-cd rag-doc-assistant
+git clone https://github.com/Vishal-7003/rag-technical-documentation-assistant.git
+cd rag-technical-documentation-assistant
 
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
